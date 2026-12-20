@@ -1,3 +1,4 @@
+/* Copyright (c) 2026 Gaurishankar Vhadle. All rights reserved. */
 'use strict';
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
 const paths={
@@ -848,4 +849,3 @@ document.addEventListener('click',e=>{
 })
 
 render();if(!current.length)intro(false);
-
