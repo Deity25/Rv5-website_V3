@@ -1,3 +1,4 @@
+/* Copyright (c) 2026 Gaurishankar Vhadle. All rights reserved. */
 'use strict';
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 // A tilted circular orbit in logo-width units. Split the trail at the logo
