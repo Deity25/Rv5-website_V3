@@ -31,3 +31,5 @@ Career examples are exploratory. There are no confirmed vacancies or admissions.
 
 ### Selected sources
 The [Vedic Heritage Portal](https://vedicheritage.gov.in/introduction/) and [Sanskrit Documents](https://sanskritdocuments.org/doc_upanishhat/upanishad_list.html) support further reading. The anatomy pages link to [OpenStax](https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull) and [Cleveland Clinic](https://my.clevelandclinic.org/health/articles/22357-dermis). The heritage timeline points to UNESCO records for [Thanjavur](https://whc.unesco.org/en/list/250/), [Konark](https://whc.unesco.org/en/list/246/), [Hampi](https://whc.unesco.org/en/list/241/) and [Nalanda](https://whc.unesco.org/en/list/1502/).
+
+<!-- Updated README -->
