@@ -1,3 +1,4 @@
+/* Copyright (c) 2026 Gaurishankar Vhadle. All rights reserved. */
 @font-face{font-family:DM;src:url(fonts/dm.ttf) format('truetype');font-weight:100 1000;font-display:swap}
 :root{--ink:#0b1b38;--text:#3e526d;--gold:#93601b;--blue:#174ede;--shade:#f2f6fc;--line:1px solid #dce4ef;--gap:clamp(48px,6.65vw,140px);--side:clamp(22px,6.35vw,180px);--header:82px}
 *{box-sizing:border-box;min-width:0}
@@ -474,4 +475,3 @@ footer{padding-top:40px;font-size:14px}
 #logbook{min-height:3.1em}
 .abyss label{margin:20px 0 5px;display:block}
 @media(prefers-reduced-motion:reduce){.plankton i{transform:none}}
-
